@@ -1,0 +1,21 @@
+{
+  "name": "sentinelwire-cybersec-news-aggregator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub-ready cybersecurity news intelligence dashboard with trusted-source ingestion scaffold.",
+  "scripts": {
+    "preview": "node server/preview.mjs",
+    "ingest": "node server/ingest.mjs",
+    "validate": "node server/validate-data.mjs"
+  },
+  "keywords": [
+    "cybersecurity",
+    "news",
+    "threat-intelligence",
+    "cve",
+    "osint",
+    "dashboard"
+  ],
+  "license": "MIT"
+}

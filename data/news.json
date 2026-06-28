@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cisa-kev-edge-0628",
+    "title": "CISA adds exploited edge gateway flaw to urgent remediation watchlist",
+    "source": "CISA",
+    "sourceId": "cisa",
+    "category": "CERT Advisories",
+    "severity": "Critical",
+    "publishedAt": "2026-06-28T08:15:00+05:30",
+    "confidence": 98,
+    "tags": [
+      "KEV",
+      "edge devices",
+      "patching",
+      "public sector"
+    ],
+    "summary": "Federal defenders are being told to prioritize exposed gateway appliances after evidence of active exploitation. The item should move into emergency patch workflows, with internet-facing asset discovery and compromise checks completed first.",
+    "aiSummary": "Exploit activity is already visible in the wild. Treat this as an externally reachable perimeter risk, patch affected gateways, and review authentication logs for suspicious access attempts.",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+    "impact": "Remote exploitation against internet-facing devices",
+    "action": "Patch, isolate exposed management interfaces, and review recent access logs."
+  },
+  {
+    "id": "nvd-library-chain-0628",
+    "title": "High-impact library vulnerability receives CVSS 9.1 score after proof-of-concept release",
+    "source": "NVD",
+    "sourceId": "nvd",
+    "category": "Vulnerabilities",
+    "severity": "High",
+    "publishedAt": "2026-06-28T05:40:00+05:30",
+    "confidence": 94,
+    "tags": [
+      "CVE",
+      "supply chain",
+      "open source",
+      "PoC"
+    ],
+    "summary": "A popular dependency used in CI systems has been rated high risk after researchers published a working exploit path. Teams should identify transitive usage before normal monthly update windows.",
+    "aiSummary": "The risk is not just direct installs. Scan software bills of materials, check CI runners, and prioritize updates where the package handles secrets or build artifacts.",
+    "url": "https://nvd.nist.gov/vuln",
+    "impact": "Potential secret exposure during build automation",
+    "action": "Run dependency inventory, update pinned versions, and rotate secrets for exposed runners."
+  },
+  {
+    "id": "mandiant-apt-cloud-0627",
+    "title": "Researchers connect cloud token theft campaign to long-running espionage cluster",
+    "source": "Mandiant",
+    "sourceId": "mandiant",
+    "category": "Threat Intelligence",
+    "severity": "High",
+    "publishedAt": "2026-06-27T21:10:00+05:30",
+    "confidence": 91,
+    "tags": [
+      "APT",
+      "cloud",
+      "identity",
+      "token theft"
+    ],
+    "summary": "A new investigation describes a campaign abusing OAuth consent and stale service principals to access cloud mailboxes and document stores. The activity is stealthy because it often avoids malware deployment.",
+    "aiSummary": "Identity controls are the detection surface. Review OAuth grants, disable unused service principals, and alert on abnormal token refresh behavior across privileged applications.",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+    "impact": "Cloud data exposure without endpoint malware signals",
+    "action": "Audit app consent, enforce conditional access, and hunt for unusual token usage."
+  },
+  {
+    "id": "talos-ransomware-0627",
+    "title": "Ransomware crew shifts initial access toward unmanaged VPN appliances",
+    "source": "Cisco Talos",
+    "sourceId": "talos",
+    "category": "Ransomware",
+    "severity": "Critical",
+    "publishedAt": "2026-06-27T16:25:00+05:30",
+    "confidence": 88,
+    "tags": [
+      "ransomware",
+      "VPN",
+      "initial access",
+      "lateral movement"
+    ],
+    "summary": "Incident responders observed a ransomware affiliate exploiting neglected VPN endpoints before moving laterally with living-off-the-land tools. Most victims lacked centralized logging for appliance authentication events.",
+    "aiSummary": "The practical gap is unmanaged perimeter inventory. Find VPN appliances, check firmware, centralize logs, and require MFA before attackers turn access into domain-wide encryption.",
+    "url": "https://blog.talosintelligence.com/",
+    "impact": "Fast privilege escalation after perimeter compromise",
+    "action": "Inventory VPNs, enforce MFA, and verify EDR visibility on jump hosts."
+  },
+  {
+    "id": "unit42-container-0627",
+    "title": "Container escape attempts rise in exposed Kubernetes development clusters",
+    "source": "Unit 42",
+    "sourceId": "unit42",
+    "category": "Cloud Security",
+    "severity": "Medium",
+    "publishedAt": "2026-06-27T14:05:00+05:30",
+    "confidence": 86,
+    "tags": [
+      "Kubernetes",
+      "containers",
+      "cloud",
+      "misconfiguration"
+    ],
+    "summary": "Threat researchers report a wave of scanning for development clusters with permissive API access and outdated runtime controls. Attackers are using commodity scripts to mine credentials and pivot.",
+    "aiSummary": "This is a hygiene-driven cloud risk. Lock down API exposure, rotate leaked kubeconfig files, and use admission controls to prevent privileged containers.",
+    "url": "https://unit42.paloaltonetworks.com/",
+    "impact": "Credential theft and workload compromise in cloud environments",
+    "action": "Restrict cluster API access, review RBAC, and enable runtime policy enforcement."
+  },
+  {
+    "id": "krebs-breach-0626",
+    "title": "Payment processor breach investigation highlights weak third-party monitoring",
+    "source": "KrebsOnSecurity",
+    "sourceId": "krebs",
+    "category": "Data Breaches",
+    "severity": "High",
+    "publishedAt": "2026-06-26T22:30:00+05:30",
+    "confidence": 83,
+    "tags": [
+      "breach",
+      "payments",
+      "third party",
+      "fraud"
+    ],
+    "summary": "An investigation into a payment processor incident points to delayed detection of anomalous partner account activity. The report raises questions about vendor access review and transaction monitoring.",
+    "aiSummary": "Third-party access should be treated like privileged internal access. Review vendor accounts, enforce tighter transaction alerts, and separate payment operations from broad admin roles.",
+    "url": "https://krebsonsecurity.com/",
+    "impact": "Fraud exposure and downstream customer notification pressure",
+    "action": "Audit vendor permissions and tighten anomaly detection on payment workflows."
+  },
+  {
+    "id": "cloudflare-ddos-0626",
+    "title": "Application-layer DDoS traffic spikes against login and API endpoints",
+    "source": "Cloudflare Radar",
+    "sourceId": "cloudflare",
+    "category": "Network Security",
+    "severity": "Medium",
+    "publishedAt": "2026-06-26T19:00:00+05:30",
+    "confidence": 89,
+    "tags": [
+      "DDoS",
+      "API",
+      "bot traffic",
+      "availability"
+    ],
+    "summary": "Internet telemetry shows higher request floods targeting authentication routes and API endpoints. The pattern suggests attackers are blending DDoS pressure with credential-stuffing attempts.",
+    "aiSummary": "Availability and account security overlap here. Rate-limit login routes, separate bot challenges for APIs, and watch for account takeover attempts during traffic spikes.",
+    "url": "https://blog.cloudflare.com/tag/radar/",
+    "impact": "Service degradation and account takeover noise",
+    "action": "Tune WAF rules, protect login APIs, and correlate DDoS events with failed sign-ins."
+  },
+  {
+    "id": "google-tag-mobile-0625",
+    "title": "Mobile spyware operators reuse infrastructure across regional targeting campaigns",
+    "source": "Google TAG",
+    "sourceId": "google-tag",
+    "category": "Research",
+    "severity": "Medium",
+    "publishedAt": "2026-06-25T12:45:00+05:30",
+    "confidence": 92,
+    "tags": [
+      "spyware",
+      "mobile",
+      "infrastructure",
+      "civil society"
+    ],
+    "summary": "Researchers identified overlapping command-and-control infrastructure used in mobile spyware campaigns aimed at high-risk users. The reporting includes network indicators useful for defensive blocklists.",
+    "aiSummary": "The indicators are most useful for high-risk user protection. Add network detections, harden mobile device management, and brief teams supporting journalists or public-interest groups.",
+    "url": "https://blog.google/threat-analysis-group/",
+    "impact": "Targeted mobile surveillance against sensitive users",
+    "action": "Deploy indicators, enforce mobile update policies, and review high-risk user protections."
+  },
+  {
+    "id": "msrc-identity-0625",
+    "title": "Identity hardening guidance updated for hybrid admin accounts",
+    "source": "Microsoft MSRC",
+    "sourceId": "msrc",
+    "category": "Identity Security",
+    "severity": "Medium",
+    "publishedAt": "2026-06-25T09:20:00+05:30",
+    "confidence": 87,
+    "tags": [
+      "identity",
+      "hybrid cloud",
+      "admin accounts",
+      "hardening"
+    ],
+    "summary": "Updated guidance recommends stricter controls for admin identities that bridge on-premises and cloud systems. The emphasis is on reducing standing privilege and improving session monitoring.",
+    "aiSummary": "Hybrid administrators are high-value targets. Move them to just-in-time access, require phishing-resistant MFA, and log privileged sessions across both environments.",
+    "url": "https://msrc.microsoft.com/blog/",
+    "impact": "Privilege abuse across cloud and on-premises boundaries",
+    "action": "Adopt JIT access, enforce strong MFA, and monitor cross-environment admin sessions."
+  },
+  {
+    "id": "bleeping-malware-0624",
+    "title": "Credential-stealing malware campaign abuses sponsored search results",
+    "source": "BleepingComputer",
+    "sourceId": "bleeping",
+    "category": "Malware",
+    "severity": "High",
+    "publishedAt": "2026-06-24T23:50:00+05:30",
+    "confidence": 84,
+    "tags": [
+      "malware",
+      "infostealer",
+      "malvertising",
+      "credentials"
+    ],
+    "summary": "A widespread infostealer campaign is using search ads that impersonate popular admin tools. The attack relies on lookalike download pages and signed but malicious installers.",
+    "aiSummary": "User intent is being hijacked at search time. Block known domains, restrict software installation, and train admins to use approved download portals.",
+    "url": "https://www.bleepingcomputer.com/",
+    "impact": "Credential theft from administrators and developers",
+    "action": "Block campaign domains, verify installer sources, and monitor for new credential dumps."
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "cisa",
+    "name": "CISA",
+    "type": "CERT Advisory",
+    "trustTier": "Official",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+    "updateCadence": "Daily",
+    "focus": [
+      "vulnerabilities",
+      "cert",
+      "critical-infrastructure"
+    ],
+    "rssUrl": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+  },
+  {
+    "id": "nvd",
+    "name": "NVD",
+    "type": "Vulnerability Database",
+    "trustTier": "Official",
+    "url": "https://nvd.nist.gov/vuln",
+    "updateCadence": "Continuous",
+    "focus": [
+      "cve",
+      "vulnerabilities"
+    ],
+    "rssUrl": "https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml"
+  },
+  {
+    "id": "msrc",
+    "name": "Microsoft MSRC",
+    "type": "Vendor Research",
+    "trustTier": "Vendor",
+    "url": "https://msrc.microsoft.com/blog/",
+    "updateCadence": "Weekly",
+    "focus": [
+      "cloud",
+      "identity",
+      "vulnerabilities"
+    ],
+    "rssUrl": "https://api.msrc.microsoft.com/update-guide/rss"
+  },
+  {
+    "id": "google-tag",
+    "name": "Google TAG",
+    "type": "Threat Research",
+    "trustTier": "Research",
+    "url": "https://blog.google/threat-analysis-group/",
+    "updateCadence": "Weekly",
+    "focus": [
+      "threat-intel",
+      "espionage"
+    ],
+    "rssUrl": "https://blog.google/threat-analysis-group/rss/"
+  },
+  {
+    "id": "mandiant",
+    "name": "Mandiant",
+    "type": "Threat Intelligence",
+    "trustTier": "Research",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+    "updateCadence": "Weekly",
+    "focus": [
+      "apt",
+      "malware",
+      "incident-response"
+    ],
+    "rssUrl": "https://cloud.google.com/blog/topics/threat-intelligence/rss/"
+  },
+  {
+    "id": "unit42",
+    "name": "Unit 42",
+    "type": "Threat Research",
+    "trustTier": "Research",
+    "url": "https://unit42.paloaltonetworks.com/",
+    "updateCadence": "Daily",
+    "focus": [
+      "malware",
+      "cloud",
+      "threat-intel"
+    ],
+    "rssUrl": "https://unit42.paloaltonetworks.com/feed/"
+  },
+  {
+    "id": "talos",
+    "name": "Cisco Talos",
+    "type": "Threat Research",
+    "trustTier": "Research",
+    "url": "https://blog.talosintelligence.com/",
+    "updateCadence": "Daily",
+    "focus": [
+      "malware",
+      "ransomware",
+      "network"
+    ],
+    "rssUrl": "https://blog.talosintelligence.com/rss/"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare Radar",
+    "type": "Internet Research",
+    "trustTier": "Research",
+    "url": "https://blog.cloudflare.com/tag/radar/",
+    "updateCadence": "Weekly",
+    "focus": [
+      "ddos",
+      "internet",
+      "cloud"
+    ],
+    "rssUrl": "https://blog.cloudflare.com/tag/radar/rss/"
+  },
+  {
+    "id": "krebs",
+    "name": "KrebsOnSecurity",
+    "type": "Investigative Journalism",
+    "trustTier": "Editorial",
+    "url": "https://krebsonsecurity.com/",
+    "updateCadence": "Weekly",
+    "focus": [
+      "breaches",
+      "crimeware",
+      "fraud"
+    ],
+    "rssUrl": "https://krebsonsecurity.com/feed/"
+  },
+  {
+    "id": "bleeping",
+    "name": "BleepingComputer",
+    "type": "Security News",
+    "trustTier": "Editorial",
+    "url": "https://www.bleepingcomputer.com/",
+    "updateCadence": "Daily",
+    "focus": [
+      "breaches",
+      "ransomware",
+      "vulnerabilities"
+    ],
+    "rssUrl": "https://www.bleepingcomputer.com/feed/"
+  }
+]
